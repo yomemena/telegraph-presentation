@@ -134,7 +134,7 @@ function go(i){
 }
 const next=()=>go((queued??cur)+1),prev=()=>go((queued??cur)-1);
 function boot(){
-  stage=$('#stage');tc=$('#trans');tctx=tc.getContext('2d');SL.forEach(s=>{s.el=$('#s-'+s.id);const e=$('.era',s.el);if(e)e.innerHTML=`<b>${s.era[0]}</b><span>${s.era[1]}</span>`});
+  stage=$('#stage');tc=$('#trans');tctx=tc.getContext('2d');SL.forEach(s=>{s.el=$('#s-'+s.id);const e=$('.era',s.el);if(e)e.innerHTML=`<b>${s.era[0]}</b><span>${s.era[1]}</span>`+(CITE[s.id]?`<cite>Source${CITE[s.id].includes(";")?"s":""}: ${CITE[s.id]}</cite>`:'')});
   fit();addEventListener('resize',fit);
   $('#next').onclick=next;$('#prev').onclick=prev;
   $('#snd').onclick=e=>{muted=!muted;tone(false);e.currentTarget.textContent=muted?'Sound off':'Sound on'};

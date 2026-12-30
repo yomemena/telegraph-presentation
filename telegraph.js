@@ -6,7 +6,7 @@ const PARTS={
   kspring:['The key spring','It pushes the lever back up after each press, so the signal ends cleanly.',0,34],
   pivot:['The pivot','It holds the lever and lets it rock. The current also leaves the key here and goes into the line.',56,-24],
   battery:['The battery','Glass jars with two metals in acid. The chemistry pushes current around the whole circuit.',0,16],
-  line:['The line wire','One wire runs from city to city. The signal travels along it almost at once.',0,-64],
+  line:['The line wire','One wire runs from city to city. The signal travels along it almost at once. On a long line it gets weak, so a relay, a small electromagnet, switches on a fresh battery.',0,-64],
   poles:['Poles and insulators','The wire sits on glass, not on wood. Glass does not conduct, so the current does not leak away in the rain.',0,46],
   earth:['The earth plates','Metal plates buried at both ends. The ground itself completes the circuit, so one wire can be enough.',0,22],
   magnet:['The electromagnet','Copper wire wound around iron. With current it becomes a magnet. Without current it stops at once.',-44,22],
